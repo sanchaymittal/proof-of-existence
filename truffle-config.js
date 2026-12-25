@@ -20,7 +20,7 @@
 
 var HDWalletProvider = require('truffle-hdwallet-provider');
 const infuraKey = "fj4jll3k.....";
-const infuraURL = 'rinkeby.infura.io/v3/ba6e14e679d743918193000678d8838d'; 
+const infuraURL = `rinkeby.infura.io/v3/${process.env.INFURA_PROJECT_ID}`; 
 const fs = require('fs');
 const mnemonic = fs.readFileSync(".secret").toString().trim();
 
